@@ -46,8 +46,6 @@ todo list pending
 
 ## Example Usage
 
----
-
 ```bash
 # Add a new task
 todo add "Read a book"
