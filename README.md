@@ -44,40 +44,9 @@ todo list completed
 todo list pending
 ```
 
-#### Edit a Task
-
-```bash
-todo edit 3 "Buy groceries and cook dinner"
-```
-
-#### Toggle Completion
-
-```bash
-todo complete 3
-todo uncomplete 3
-```
-
-#### Delete a Task
-
-```bash
-todo delete 3
-```
-
-### Interactive Mode
-
-Just run:
-
-```bash
-todo
-```
-
-You'll be guided through prompts to manage your tasks interactively.
-
-## Data Storage
-
-All tasks are stored in a local SQLite database at `data/todos.db`. No cloud required—your data stays with you.
-
 ## Example Usage
+
+---
 
 ```bash
 # Add a new task
@@ -87,6 +56,10 @@ todo add "Read a book"
 todo list all
 # Then select a task to edit, complete/mark as pending, or delete
 ```
+
+## Data Storage
+
+All tasks are stored in a local SQLite database at `data/todos.db`. No cloud required—your data stays with you.
 
 ## Contributing
 
